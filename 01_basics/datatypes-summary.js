@@ -84,3 +84,39 @@ const myFunction = function (){
 // console.log(typeof myFunction) // function object
 
 // ****Link to read typeof operator: https://tc39.es/ecma262/#sec-typeof-operator
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Types of Memory in JavaScript:
+
+// 1. Stack Memory:  Stack(Primitives)
+
+
+// Stack memory is used to store primitive data types and function calls. It is a region of memory that follows the Last In First Out (LIFO) principle. When a function is called, its local variables and parameters are stored in the stack memory. Once the function execution is complete, the memory is released.
+
+// 2. Heap Memory:  heap(Non-Primitives)
+
+// Heap memory is used to store non-primitive data types such as objects and arrays. It is a region of memory that allows dynamic memory allocation. When an object or array is created, it is stored in the heap memory, and a reference to that memory location is stored in the stack memory. The heap memory is managed by the JavaScript engine's garbage collector, which automatically frees up memory that is no longer in use.
+
+let myName = "Uttkarash777"; // stored in stack memory
+
+let anotherName = myName; // anotherName is also stored in stack memory and holds the same value as myName
+
+// console.log(anotherName);
+
+anotherName = "happy"; // changing the value of anotherName does not affect myName
+
+// console.log(myName); 
+// console.log(anotherName);
+
+let userOne = { 
+    email: "user1@gmail.com",
+    age: 21 };  // stored in heap memory
+
+let userTwo = userOne; // userTwo is a reference to the same object in heap memory
+
+userTwo.email = "user2@gmail.com"; // changing the email property of userTwo also affects userOne because they both reference the same object in heap memory
+userTwo.age = 22; 
+
+console.log(userOne); 
+console.log(userTwo);
