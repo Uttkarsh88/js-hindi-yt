@@ -24,7 +24,7 @@
 // console.log(undefined == "undefined")
 
 // strict equality operator (===) checks for both value and type --> 
-console .log(1 === 1) // true
-console .log(1 === "1") // false
-console .log(1 !== "1") // true
+// console .log(1 === 1) // true
+// console .log(1 === "1") // false
+// console .log(1 !== "1") // true
 
